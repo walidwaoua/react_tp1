@@ -1,3 +1,8 @@
+.header { display: flex; align-items: center; justify-content: space-between; padding: 0.75rem 1.25rem; background: linear-gradient(120deg, #1f3b73, #2b59c3); color: white; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+.left { display: flex; align-items: center; gap: 0.75rem; }
+.logo { font-size: 1.2rem; letter-spacing: 0.5px; }
+.menuBtn { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); color: white; width: 36px; height: 36px; border-radius: 8px; cursor: pointer; font-size: 1.1rem; display: grid; place-items: center; transition: background 0.2s, transform 0.2s; }
+.menuBtn:hover { background: rgba(255,255,255,0.25); transform: translateY(-1px); }
 .right { display: flex; align-items: center; gap: 1rem; }
 .userName { font-size: 0.9rem; opacity: 0.9; }
 .logoutBtn { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3);

@@ -1,0 +1,7 @@
+.form { display: flex; gap: 0.5rem; align-items: center; }
+.input { flex: 1; padding: 0.5rem 0.75rem; border: 1px solid #d0d5dd; border-radius: 8px; font-size: 0.95rem; }
+.colorPicker { width: 48px; height: 40px; border: 1px solid #d0d5dd; border-radius: 8px; padding: 4px; background: #fff; }
+.submit { padding: 0.55rem 1rem; background: #1b8c3e; color: white; border: none; border-radius: 8px; cursor: pointer; font-size: 0.95rem; }
+.submit:disabled { background: #9cc7a7; cursor: not-allowed; }
+.cancel { padding: 0.55rem 0.9rem; background: #f3f4f6; color: #374151; border: 1px solid #d1d5db; border-radius: 8px; cursor: pointer; font-size: 0.95rem; }
+.cancel:hover { background: #e5e7eb; }
